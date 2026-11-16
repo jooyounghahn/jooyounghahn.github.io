@@ -127,7 +127,15 @@ def fmt_source(e: dict) -> str:
     if e.get("type") == "patent":
         return f"{esc(e.get('venue'))}, {e.get('year')}"
     if e.get("type") == "preprint":
-        return f"Preprint, {esc(e.get('venue'))}, {esc(status)}, {e.get('year')}"
+        pub = e.get("published_in")
+        if pub:
+            jv = f"<i>{esc(pub['venue'])}</i>"
+            if pub.get("url"):
+                jv = f'<a href="{esc(pub["url"])}" target="_blank" rel="noopener">{jv}</a>'
+            return (f"Preprint, {esc(e.get('venue'))}, {e.get('year')} · "
+                    f"published in {jv}, {pub['year']}")
+        mid = f", {esc(status)}" if status and status != "published" else ""
+        return f"Preprint, {esc(e.get('venue'))}{mid}, {e.get('year')}"
     if e.get("type") == "submitted":
         return f"Submitted to <i>{esc(e.get('venue'))}</i>, {e.get('year')}"
     parts = [f"<i>{esc(e.get('venue'))}</i>"]

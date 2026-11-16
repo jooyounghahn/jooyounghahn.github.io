@@ -106,9 +106,114 @@
    "evidence": "Re-verified: doi.org 403 to curl (ACS), Crossref 200: 97(46) 25853-25867, online 14 Nov 2025; authors match Crossref and library .md."
   },
   {
+   "year": 2026,
+   "type": "preprint",
+   "status": "under review",
+   "posted": "2026-11-12",
+   "authors": [
+    "Hwijae Son",
+    "Sung Woong Cho",
+    "Jooyoung Hahn"
+   ],
+   "title": "A Lower-envelope Eikonal Neural Operator",
+   "venue": "arXiv:2611.16240",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2611.16240",
+   "paper_key": "",
+   "evidence": "arXiv API 2026-11-16: v1 12 Nov 2026, no journal-ref or DOI."
+  },
+  {
+   "year": 2026,
+   "type": "preprint",
+   "status": "under review",
+   "posted": "2026-08-27",
+   "authors": [
+    "Taegeon Kim",
+    "Hojun You",
+    "Jooyoung Hahn",
+    "Chongam Kim"
+   ],
+   "title": "High-Order Discontinuous Galerkin Wall-Distance Computation on Curved Meshes via Singular Gradient Regularization of the Eikonal Equation",
+   "venue": "SSRN",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.2139/ssrn.7361121",
+   "url": "",
+   "paper_key": "",
+   "evidence": "Crossref posted-content 10.2139/ssrn.7361121, created 27 Aug 2026. No published version in Crossref (2026-11-16)."
+  },
+  {
+   "year": 2025,
+   "type": "preprint",
+   "status": "published",
+   "posted": "2025-07-15",
+   "authors": [
+    "Jihun Han",
+    "Jooyoung Hahn"
+   ],
+   "title": "A Stochastic Vanishing Viscosity Approach for Eikonal Equations",
+   "venue": "SSRN (two postings: 5340721, 5352686)",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.2139/ssrn.5352686",
+   "url": "",
+   "paper_key": "",
+   "published_in": {
+    "venue": "Journal of Computational Physics",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.jcp.2026.115154"
+   },
+   "evidence": "Crossref posted-content 10.2139/ssrn.5340721 (5 Jul 2025) and 10.2139/ssrn.5352686 (15 Jul 2025). Published: JCP 564, 115154 (2026), the journal entry in this file."
+  },
+  {
    "year": 2025,
    "type": "preprint",
    "status": "under review",
+   "posted": "2025-05-13",
+   "authors": [
+    "Yesom Park",
+    "Jooyoung Hahn"
+   ],
+   "title": "Deep Learning with Viscosity-Reduction Variational Approach for Anisotropic Eikonal Equations",
+   "venue": "SSRN (two postings: 5252237, 5361725)",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.2139/ssrn.5361725",
+   "url": "",
+   "paper_key": "",
+   "evidence": "Crossref posted-content 10.2139/ssrn.5252237 (13 May 2025) and 10.2139/ssrn.5361725 (22 Jul 2025). No published version in Crossref. Tex: under review at Journal of Computational Physics."
+  },
+  {
+   "year": 2025,
+   "type": "preprint",
+   "status": "under review",
+   "posted": "2025-04-08",
+   "authors": [
+    "Jooyoung Hahn",
+    "Karol Mikula",
+    "Peter Frolkovič"
+   ],
+   "title": "Eikonal boundary condition for level set method",
+   "venue": "arXiv:2504.05845",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2504.05845",
+   "paper_key": "",
+   "evidence": "arXiv abs page (v1 8 Apr 2025, v2 14 Aug 2026), no journal-ref or DOI. Same paper as SSRN 4712362 (2024). Tex: under review at Japan Journal of Industrial and Applied Mathematics."
+  },
+  {
+   "year": 2025,
+   "type": "preprint",
+   "status": "under review",
+   "posted": "2025-02-09",
    "authors": [
     "Yesom Park",
     "Imseong Park",
@@ -123,44 +228,158 @@
    "doi": "",
    "url": "https://arxiv.org/abs/2502.06047",
    "paper_key": "",
-   "evidence": "Re-verified: arXiv abs page, only v1 (9 Feb 2025), no journal-ref or DOI; Crossref title search finds no published version. Tex: under review at International Journal of Computer Vision. Not in PAPERS_HAHN."
+   "evidence": "arXiv abs page, only v1 (9 Feb 2025), no journal-ref or DOI; Crossref title search finds no published version. Tex: under review at International Journal of Computer Vision."
   },
   {
    "year": 2025,
    "type": "preprint",
-   "status": "under review",
+   "status": "published",
+   "posted": "2025-04-01",
    "authors": [
-    "Yesom Park",
+    "Seol Ah Park",
+    "Yongsoo Kim",
+    "Paweł Dłotko",
+    "Davide Gurnari",
     "Jooyoung Hahn"
    ],
-   "title": "Deep Learning with Viscosity-Reduction Variational Approach for Anisotropic Eikonal Equations",
-   "venue": "SSRN",
+   "title": "Spatial Analysis of Malignant-Immune Cell Interactions in the Tumor Microenvironment Using Topological Data Analysis",
+   "venue": "bioRxiv",
    "volume": "",
    "issue": "",
    "pages": "",
-   "doi": "10.2139/ssrn.5361725",
+   "doi": "10.1101/2025.03.27.645762",
    "url": "",
    "paper_key": "",
-   "evidence": "Re-verified: Crossref posted-content 10.2139/ssrn.5361725 (created 22 Jul 2025), the later of two SSRN postings (the other is 10.2139/ssrn.5252237, 13 May 2025, the one cited in commented-out tex). doi.org resolves to ssrn.com (403 to curl). No published version in Crossref. Tex: under review at Journal of Computational Physics. Not in PAPERS_HAHN."
+   "published_in": {
+    "venue": "npj Systems Biology and Applications",
+    "year": 2026,
+    "url": "https://doi.org/10.1038/s41540-026-00763-7"
+   },
+   "evidence": "Crossref posted-content 10.1101/2025.03.27.645762 (bioRxiv, created 1 Apr 2025). Published: npj Systems Biology and Applications (2026), the journal entry in this file."
   },
   {
-   "year": 2025,
+   "year": 2024,
+   "type": "preprint",
+   "status": "published",
+   "posted": "2024-12-31",
+   "authors": [
+    "Geonho Hwang",
+    "Yesom Park",
+    "Yueun Lee",
+    "Jooyoung Hahn",
+    "Myungjoo Kang"
+   ],
+   "title": "Localized Estimation of Condition Numbers for MILU Preconditioners on a Graph",
+   "venue": "arXiv:2501.00245",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2501.00245",
+   "paper_key": "",
+   "published_in": {
+    "venue": "SIAM Journal on Numerical Analysis",
+    "year": 2026,
+    "url": "https://doi.org/10.1137/24M1722134"
+   },
+   "evidence": "arXiv API: v1 31 Dec 2024. Published: SINUM 64(4) 1443-1477 (2026)."
+  },
+  {
+   "year": 2024,
    "type": "preprint",
    "status": "under review",
+   "posted": "2024-01-31",
    "authors": [
     "Jooyoung Hahn",
     "Karol Mikula",
     "Peter Frolkovič"
    ],
-   "title": "Eikonal boundary condition for level set method",
-   "venue": "arXiv:2504.05845",
+   "title": "Eikonal Boundary Condition for Level Set Method",
+   "venue": "SSRN",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.2139/ssrn.4712362",
+   "url": "",
+   "paper_key": "",
+   "evidence": "Crossref posted-content 10.2139/ssrn.4712362, created 31 Jan 2024. Later also arXiv:2504.05845."
+  },
+  {
+   "year": 2023,
+   "type": "preprint",
+   "status": "published",
+   "posted": "2023-10-31",
+   "authors": [
+    "Yesom Park",
+    "Taekyung Lee",
+    "Jooyoung Hahn",
+    "Myungjoo Kang"
+   ],
+   "title": "p-Poisson surface reconstruction in curl-free flow from point clouds",
+   "venue": "arXiv:2310.20095",
    "volume": "",
    "issue": "",
    "pages": "",
    "doi": "",
-   "url": "https://arxiv.org/abs/2504.05845",
+   "url": "https://arxiv.org/abs/2310.20095",
    "paper_key": "",
-   "evidence": "Re-verified: arXiv abs page (v1 8 Apr 2025, v2 14 Aug 2026), no journal-ref or DOI; earlier SSRN posting 10.2139/ssrn.4712362 (Jan 2024). No published version in Crossref. Tex: under review at Japan Journal of Industrial and Applied Mathematics. Not in PAPERS_HAHN."
+   "published_in": {
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS 2023)",
+    "year": 2023,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/bd18189308a4c45c7d71ca83acf3deaa-Abstract-Conference.html"
+   },
+   "evidence": "arXiv API: v1 31 Oct 2023. Published: NeurIPS 2023, vol 36."
+  },
+  {
+   "year": 2023,
+   "type": "preprint",
+   "status": "published",
+   "posted": "2023-05-14",
+   "authors": [
+    "Yesom Park",
+    "Chang hoon Song",
+    "Jooyoung Hahn",
+    "Myungjoo Kang"
+   ],
+   "title": "ReSDF: Redistancing Implicit Surfaces using Neural Networks",
+   "venue": "arXiv:2305.08174",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2305.08174",
+   "paper_key": "",
+   "published_in": {
+    "venue": "Journal of Computational Physics",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.jcp.2024.112803"
+   },
+   "evidence": "arXiv API: v1 14 May 2023. Published: JCP 502, 112803 (2024)."
+  },
+  {
+   "year": 2023,
+   "type": "preprint",
+   "status": "published",
+   "posted": "2023-01-27",
+   "authors": [
+    "Jooyoung Hahn",
+    "Karol Mikula",
+    "Peter Frolkovič"
+   ],
+   "title": "Laplacian regularized eikonal equation with Soner boundary condition on polyhedral meshes",
+   "venue": "arXiv:2301.11656",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2301.11656",
+   "paper_key": "",
+   "published_in": {
+    "venue": "Computers & Mathematics with Applications",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.camwa.2023.12.016"
+   },
+   "evidence": "arXiv API: v1 27 Jan 2023, DOI 10.1016/j.camwa.2023.12.016. Published: CAMWA 156, 74-86 (2024)."
   },
   {
    "year": 2024,
