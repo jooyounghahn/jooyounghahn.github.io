@@ -109,6 +109,25 @@
    "year": 2026,
    "type": "preprint",
    "status": "under review",
+   "posted": "2026-11-24",
+   "authors": [
+    "Yesom Park",
+    "Jooyoung Hahn"
+   ],
+   "title": "A Unit-Gradient Neural Variational Method for Anisotropic Eikonal Equations",
+   "venue": "arXiv:2611.32043",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2611.32043",
+   "paper_key": "",
+   "evidence": "arXiv abs page 2026-11-26: v1 24 Nov 2026, math.NA, no journal-ref or DOI."
+  },
+  {
+   "year": 2026,
+   "type": "preprint",
+   "status": "under review",
    "posted": "2026-11-12",
    "authors": [
     "Hwijae Son",
