@@ -17,7 +17,6 @@
      "period": "2027–2029",
      "title": "1 PhD and 1 postdoc positions at CTU in Prague",
      "where": "Department of Software Engineering, FNSPE, Czech Technical University in Prague",
-     "status": "Pre-announcement, official call to follow",
      "note": "Geometry-informed topological data analysis, PDE and deep-learning segmentation of microglia in 3D + time microscopy. One PhD and one postdoc position, funded for three years; supervised by Jooyoung Hahn, with partners in Warsaw and at ISTA.",
      "facts": [
       {
@@ -30,7 +29,16 @@
       },
       {
        "label": "Official call",
-       "value": "PhD: FNSPE application in mid-December 2026"
+       "value": [
+        [
+         "PhD:",
+         "FNSPE application by 15 December 2026"
+        ],
+        [
+         "Postdoc:",
+         "Send an email"
+        ]
+       ]
       },
       {
        "label": "Starts",
@@ -46,7 +54,8 @@
        "label": "Read the flyer",
        "href": "jobs/MIND-MAP_PhD_CTU_Prague.html",
        "file": "assets/flyers/MIND-MAP_PhD_CTU_Prague.html",
-       "cta": "Full details, one page"
+       "cta": "Full details, one page",
+       "hidden": true
       }
      ],
      "new": true

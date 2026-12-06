@@ -511,11 +511,19 @@ def page_talks(talks) -> str:
     return "\n".join(parts)
 
 
+def fact_value(v) -> str:
+    """A fact's value: a string, or rows [[sub-label, text], ...] shown as aligned columns."""
+    if isinstance(v, str):
+        return txt(v)
+    return '<span class="rows">' + "".join(f'<span>{txt(a)}</span><span>{txt(b)}</span>' for a, b in v) + "</span>"
+
+
 def page_jobs(jobs) -> str:
     """A group is either a plain list or, with "project", a description (name, full,
     tagline, body, lead) whose openings are indented under it.
     Each item: period, title, status, optional where, note, facts (label/value pairs,
-    e.g. deadlines), new (flag) and links; a link with "file" points at a flyer that
+    e.g. deadlines; a value may be rows [[sub-label, text], ...]), new (flag) and links;
+    a link with "hidden" is neither shown nor published; a link with "file" points at a flyer that
     build() copies into jobs/ unchanged, and "cta" makes it the prominent button."""
     nt = ' target="_blank" rel="noopener"'
     parts = ['<h1 class="page">Jobs</h1>']
@@ -524,10 +532,11 @@ def page_jobs(jobs) -> str:
     for g in jobs.get("groups", []):
         lis = []
         for it in g.get("items", []):
+            it = {**it, "links": [l for l in it.get("links", []) if not l.get("hidden")]}
             meta = " · ".join(x for x in (it.get("where"), f'<span class="st">{esc(it["status"])}</span>'
                                           if it.get("status") else "") if x)
             note = f'<p class="te">{txt(it["note"])}</p>' if it.get("note") else ""
-            facts = "".join(f'<div><dt>{txt(f["label"])}</dt><dd>{txt(f["value"])}</dd></div>'
+            facts = "".join(f'<div><dt>{txt(f["label"])}</dt><dd>{fact_value(f["value"])}</dd></div>'
                             for f in it.get("facts", []))
             facts = f'<dl class="facts">{facts}</dl>' if facts else ""
             cta = "".join(f'<a class="cta" href="{esc(l["href"])}"{nt}>{esc(l["label"])}'
@@ -605,7 +614,7 @@ def build(out_dir: str = "docs") -> Path:
     for g in jobs.get("groups", []):
         for it in g.get("items", []):
             for l in it.get("links", []):
-                if l.get("file"):
+                if l.get("file") and not l.get("hidden"):   # a hidden flyer is not published
                     src = (SITE / l["file"]).resolve()
                     sources[f'flyer {l["href"]}'] = src
                     flyers[l["href"]] = src

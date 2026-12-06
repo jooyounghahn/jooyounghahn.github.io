@@ -260,6 +260,7 @@ a.cta .sub{font-size:.8rem;font-weight:400;opacity:.85}
 .facts{display:grid;gap:.1rem .9rem;margin:.45rem 0 .1rem;font-size:.87rem;line-height:1.45}
 .facts dt{color:var(--muted)}
 .facts dd{margin:0}
+.facts .rows{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 .6rem}
 @media (min-width:460px){
   .facts>div{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:.9rem}
 }
