@@ -5,6 +5,26 @@
   {
    "year": 2026,
    "type": "journal",
+   "status": "in press",
+   "authors": [
+    "Taegeon Kim",
+    "Hojun You",
+    "Jooyoung Hahn",
+    "Chongam Kim"
+   ],
+   "title": "High-Order Discontinuous Galerkin Wall-Distance Computation on Curved Meshes via Singular Gradient Regularization of the Eikonal Equation",
+   "venue": "Journal of Computational Physics",
+   "volume": "",
+   "issue": "",
+   "pages": "115680",
+   "doi": "10.1016/j.jcp.2026.115680",
+   "url": "",
+   "paper_key": "",
+   "evidence": "Crossref 2026-12-17: journal-article, article 115680, no volume yet (in press); doi.org -> Elsevier PII S0021999126010284."
+  },
+  {
+   "year": 2026,
+   "type": "journal",
    "status": "published",
    "authors": [
     "Eunsuh Kim",
@@ -147,7 +167,7 @@
   {
    "year": 2026,
    "type": "preprint",
-   "status": "under review",
+   "status": "published",
    "posted": "2026-08-27",
    "authors": [
     "Taegeon Kim",
@@ -163,7 +183,12 @@
    "doi": "10.2139/ssrn.7361121",
    "url": "",
    "paper_key": "",
-   "evidence": "Crossref posted-content 10.2139/ssrn.7361121, created 27 Aug 2026. No published version in Crossref (2026-11-16)."
+   "published_in": {
+    "venue": "Journal of Computational Physics",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.jcp.2026.115680"
+   },
+   "evidence": "Crossref posted-content 10.2139/ssrn.7361121, created 27 Aug 2026. Published: JCP article 115680 (2026, in press), the journal entry in this file."
   },
   {
    "year": 2025,
